@@ -1,0 +1,20 @@
+{
+  "_about": "Kids' birthday — Butterfly & rainbow theme. All names, places and links are made up.",
+  "occasion": "Birthday", "eyebrow": "You're invited to", "title": "Maya's Birthday Party",
+  "subtitle": "She's turning", "badge": "5", "host": "The Rivera family",
+  "intro": "Come celebrate with games, cake and lots of fun!",
+  "date": "2026-12-12", "start": "3:00 PM", "end": "5:00 PM",
+  "venue": "Rainbow Play Café", "address": "123 Sample Street, Springfield, ST 00000",
+  "note_title": "A gentle note on timing",
+  "note_text": "The venue's timings are fixed, so we'll start and end right on time. We'd be grateful if you could arrive a few minutes early!",
+  "good_to_know": "Socks required for kids and grown-ups\nThe venue is nut-free",
+  "theme": "butterfly", "count_mode": "Adults and kids", "max_party": 10,
+  "ask_email": "No", "ask_kids_names": "Yes", "ask_dietary": "No", "ask_message": "Yes", "message_label": "A note for Maya",
+  "link_url": "https://example.com/waiver", "link_label": "Sign the waiver", "link_note": "Each child needs a signed waiver before playing.",
+  "link_track": "Yes", "link_done_label": "Waiver", "passcode": "demo",
+  "_demoGuests": [
+    {"name": "Priya & Sam Lee", "phone": "(555) 010-0123", "attending": "Yes", "adults": 2, "kids": 2, "kidsNames": "Ava, Leo", "message": "Happy birthday Maya!", "linkDone": true},
+    {"name": "The Okafors", "phone": "555-010-0199", "attending": "Yes", "adults": 2, "kids": 1, "kidsNames": "Zara", "linkDone": false},
+    {"name": "Emily Carter", "phone": "555-010-0144", "attending": "No", "adults": 0, "kids": 0, "message": "So sorry, we'll be traveling!"}
+  ]
+}

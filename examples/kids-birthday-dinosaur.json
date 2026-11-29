@@ -1,0 +1,18 @@
+{
+  "_about": "Kids' birthday — Dinosaurs & adventure theme. All names, places and links are made up.",
+  "occasion": "Birthday", "eyebrow": "Stomp on over to", "title": "Leo's Dino-Mite Birthday",
+  "subtitle": "He's turning", "badge": "6", "host": "Jordan & Casey",
+  "intro": "Fossil digs, dino games and a ROAR-ing good time.",
+  "date": "2027-03-06", "start": "11:00 AM", "end": "1:30 PM",
+  "venue": "Fossil Fun Park", "address": "45 Example Avenue, Riverton, ST 00000",
+  "note_title": "Dress for mess!", "note_text": "We'll be digging for fossils in the sand pit, so comfy clothes that can get dirty are best.",
+  "good_to_know": "Pizza and juice will be served\nParking is free in the side lot",
+  "theme": "dinosaur", "count_mode": "Adults and kids", "max_party": 8,
+  "ask_kids_names": "Yes", "ask_dietary": "Yes", "ask_message": "No",
+  "q1": "What's your child's favourite dinosaur?",
+  "link_url": "", "link_track": "No", "passcode": "demo",
+  "_demoGuests": [
+    {"name": "The Nguyens", "phone": "555-010-0222", "attending": "Yes", "adults": 1, "kids": 2, "kidsNames": "Max, Ivy", "dietary": "Ivy is vegetarian", "a1": "T-Rex!"},
+    {"name": "Hannah Brooks", "phone": "555-010-0333", "attending": "Yes", "adults": 2, "kids": 1, "kidsNames": "Ollie", "a1": "Stegosaurus"}
+  ]
+}

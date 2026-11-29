@@ -1,0 +1,20 @@
+{
+  "_about": "Bridal shower — Floral theme, total-guests mode, registry link. All names, places and links are made up.",
+  "occasion": "Bridal shower", "eyebrow": "Please join us for a", "title": "Bridal Shower honoring Emma",
+  "subtitle": "Brunch, blooms & bubbly", "badge": "", "host": "Sophie & the bridesmaids",
+  "intro": "An afternoon of brunch, games and celebrating Emma before the big day.",
+  "date": "2027-04-17", "start": "11:30 AM", "end": "2:00 PM",
+  "venue": "The Garden Room", "address": "8 Placeholder Lane, Maplewood, ST 00000",
+  "note_title": "Shhh — it's a surprise!", "note_text": "Please arrive by 11:15 so we're all there when Emma walks in.",
+  "good_to_know": "Garden attire\nBrunch will be served",
+  "theme": "floral", "count_mode": "Total guests only", "max_party": 4,
+  "ask_email": "Yes", "ask_dietary": "Yes", "ask_message": "Yes", "message_label": "A note or advice for Emma",
+  "q1": "Song you'd love to hear?",
+  "deadline": "2027-04-01",
+  "link_url": "https://example.com/registry", "link_label": "View the registry", "link_note": "Gifts are optional — the registry is here if you'd like it.",
+  "link_track": "No", "passcode": "demo",
+  "_demoGuests": [
+    {"name": "Grace Kim", "phone": "555-010-0411", "email": "grace@example.com", "attending": "Yes", "adults": 1, "kids": 0, "dietary": "Gluten-free", "message": "So happy for you!"},
+    {"name": "Aunt Rosa", "phone": "555-010-0412", "attending": "Yes", "adults": 2, "kids": 0, "a1": "Dancing Queen"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_about": "Anniversary dinner — Elegant minimal theme, capacity limit and deadline. All names, places and links are made up.",
+  "occasion": "Anniversary", "eyebrow": "You are cordially invited", "title": "Celebrating 25 Years",
+  "subtitle": "Anita & Raj", "badge": "", "host": "Their children",
+  "intro": "Join us for an evening of dinner, music and memories as we celebrate a silver anniversary.",
+  "date": "2027-06-19", "start": "7:00 PM", "end": "10:30 PM",
+  "venue": "The Linden Hotel — Ballroom", "address": "1 Demo Plaza, Lakeside, ST 00000",
+  "note_title": "Dress code", "note_text": "Cocktail attire. Dinner will be served at 7:30 PM sharp.",
+  "good_to_know": "Valet parking available\nAdults-only evening",
+  "theme": "elegant", "count_mode": "Total guests only", "max_party": 2,
+  "ask_email": "Yes", "ask_dietary": "Yes", "ask_message": "Yes", "message_label": "A memory or wish for the couple",
+  "deadline": "2027-05-31", "capacity": 80,
+  "link_url": "", "link_track": "No", "passcode": "demo",
+  "_demoGuests": [
+    {"name": "Dr. & Mrs. Mehta", "phone": "555-010-0511", "attending": "Yes", "adults": 2, "kids": 0, "dietary": "One vegetarian", "message": "Congratulations on 25 wonderful years!"},
+    {"name": "Tom Fischer", "phone": "555-010-0512", "attending": "No", "adults": 0, "kids": 0}
+  ]
+}

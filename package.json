@@ -1,0 +1,17 @@
+{
+  "name": "rsvp-kit",
+  "version": "1.0.0",
+  "description": "Free, themeable RSVP pages for any event — runs on Google Sheets + Apps Script. No server, no coding.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "preview": "node tools/preview.js",
+    "bundle": "node tools/bundle.js",
+    "push": "clasp push",
+    "deploy": "clasp deploy"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  },
+  "keywords": ["rsvp", "invitation", "google-apps-script", "google-sheets", "party", "event", "wedding", "birthday"]
+}
