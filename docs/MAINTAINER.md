@@ -16,8 +16,11 @@ The quick start relies on a public Google Sheet that already contains the code. 
 5. **Don't deploy the template.** Each user deploys their own copy.
 6. Delete any test rows in **RSVPs**.
 7. **Share → General access → Anyone with the link → Viewer.**
-8. Copy the Sheet's ID from its URL (`/d/<ID>/edit`). In `README.md` and `docs/SETUP.md`, replace
-   `https://docs.google.com/spreadsheets/d/YOUR_TEMPLATE_ID/copy` with your ID.
+8. Copy the Sheet's ID from its URL (`/d/<ID>/edit`). The template link is `https://docs.google.com/spreadsheets/d/<ID>/copy`.
+9. Test it in a private/incognito window: you should see **Make a copy**, and the copy should have the **🎉 RSVP Kit** menu.
+10. Make it the recommended path in the docs:
+    - **README.md:** replace the "📌 coming soon" note and step 1 with: *"Open the template and click **Make a copy**"*, using your link.
+    - **docs/SETUP.md:** fill in *Option B: Copy the template* with the link, mark it recommended, and move it above Option A.
 
 > Copies are independent. Updating the template doesn't change anyone's existing copy, and you never get access to their data.
 

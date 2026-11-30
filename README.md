@@ -35,17 +35,22 @@ It runs on your own Google account using Google Apps Script. It's free, and your
 
 ---
 
-## Quick start (about 20 minutes)
+## Quick start (about 30 minutes)
 
-> Full illustrated steps are in **[docs/SETUP.md](docs/SETUP.md)**.
+> Full step-by-step instructions, with troubleshooting, are in **[docs/SETUP.md](docs/SETUP.md)**.
 
-**1. Get your copy.** Open the template and click **Make a copy**. The code comes with it:
-👉 **[Make a copy of the RSVP Kit template](https://docs.google.com/spreadsheets/d/YOUR_TEMPLATE_ID/copy)**
-*(Prefer to install by hand? See [Manual install](docs/SETUP.md#option-b--manual-install-3-files).)*
+> 📌 **A one-click "Make a copy" template is coming soon.** Until then, install by pasting 3 files, as in step 1. It's a one-time job of about 10 minutes.
+
+**1. Install the code.**
+- Create a new Google Sheet at [sheets.new](https://sheets.new), then click **Extensions → Apps Script**.
+- Replace everything in **Code.gs** with the contents of [`dist/RSVPKit.gs`](dist/RSVPKit.gs).
+- Add an HTML file named exactly **`Rsvp`** containing [`dist/Rsvp.html`](dist/Rsvp.html), and another named **`Admin`** containing [`dist/Admin.html`](dist/Admin.html).
+- Save, choose **`setup`** in the function dropdown, click **▶ Run**, and approve the permissions. Google says the app is "unverified"; click **Advanced → Go to … (unsafe) → Allow**. It's your own script.
+- Reload the Sheet. You'll see a **Setup** tab, an **RSVPs** tab and a **🎉 RSVP Kit** menu.
 
 **2. Fill in the `Setup` tab.** Type your event details into column B. Every row has help text, and dropdowns handle the theme and the Yes/No choices. Change the **passcode**.
 
-**3. Check it.** Click **🎉 RSVP Kit → 2. Check my settings**. The first time, Google asks you to approve the script. Click **Advanced → Go to … (unsafe) → Allow**; it's your own script.
+**3. Check it.** Click **🎉 RSVP Kit → 2. Check my settings** and fix anything it reports.
 
 **4. Publish it.** Open **Extensions → Apps Script → Deploy → New deployment**. Choose the type **Web app**, set *Execute as* to **Me** and *Who has access* to **Anyone**, then click **Deploy**.
 

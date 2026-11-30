@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Syntax-check every .gs file
+        run: |
+          for f in $(find src -name '*.gs'); do cp "$f" /tmp/check.js && node --check /tmp/check.js || { echo "Syntax error in $f"; exit 1; }; done
+      - name: Build previews from the real server code
+        run: node tools/preview.js
+      - name: dist/ is up to date
+        run: |
+          node tools/bundle.js
+          git diff --exit-code dist/ || { echo "Run 'npm run bundle' and commit dist/"; exit 1; }
